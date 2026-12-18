@@ -1,17 +1,15 @@
 # Lighthouse accessibility report
 
-The code-level accessibility fixes and browser interaction checks are prepared for Practice 13.
+Фактический Lighthouse-отчёт ещё не добавлен. Этот файл — инструкция, а не результат аудита и не подтверждение определённого балла.
 
-**A real Lighthouse report has not yet been generated.** Do not treat this file as a Lighthouse result. Run the audit in Chrome after opening the project through a local server, then save the actual Lighthouse HTML report or screenshot in this folder as `accessibility-report.html` or `accessibility-report.png`.
+## Как выполнить аудит
 
-Recommended pages: `index.html`, `catalog.html`, and `order.html`. Select the Accessibility category. Fix any remaining flagged issues and rerun the audit before submission.
+1. Из корня проекта запустите локальный сервер: `python -m http.server 8000`.
+2. Откройте `http://localhost:8000/` в Chrome.
+3. Откройте DevTools → Lighthouse.
+4. Выберите категорию Accessibility и запустите проверку.
+5. Повторите для `catalog.html` и `order.html` (также рекомендуется проверить остальные страницы).
+6. Исправьте найденные проблемы и повторите аудит.
+7. Сохраните реальные отчёты или скриншоты в этой папке, например `accessibility-index.html`, `accessibility-catalog.html` и `accessibility-order.html`.
 
-## Run locally
-
-From the project root:
-
-```bash
-python -m http.server 8000
-```
-
-Open `http://localhost:8000/` in Chrome, then DevTools → Lighthouse → Accessibility → Analyze page load.
+После выполнения замените этот текст фактическими результатами: дата проверки, проверенные страницы, баллы и оставшиеся замечания. Не указывайте вымышленные оценки.
