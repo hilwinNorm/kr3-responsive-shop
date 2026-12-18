@@ -25,6 +25,7 @@
 - [x] Named navigation landmarks
 - [x] All images have alt attributes
 - [x] All visible form controls have labels
+- [x] Accessible form-validation script is loaded
 - [x] aria-labelledby references exist
 - [x] Local links resolve
 ### `index.html`
@@ -49,8 +50,10 @@
 - [x] Named navigation landmarks
 - [x] All images have alt attributes
 - [x] All visible form controls have labels
+- [x] Consent checkbox has an ID for dynamic error association
 - [x] aria-labelledby references exist
 - [x] Local links resolve
+- [x] Accessible form-validation script is loaded
 ### `product.html`
 - [x] Page title
 - [x] Exactly one h1
@@ -86,3 +89,15 @@ Ratios are calculated from the explicitly declared project colours. WCAG AA norm
 - PostCSS parsed `css/style.css` and `css/responsive.css` without syntax errors.
 - Local links, stylesheets, scripts and image paths were checked against files in the project.
 - Browser-based keyboard interaction and an actual Lighthouse run remain to be completed in Chrome. See `README.md` in this folder for the required Lighthouse steps.
+
+## Final Practice 14 pass
+
+- [x] Five required HTML pages are present.
+- [x] `style.css` is loaded before `responsive.css` on every page.
+- [x] All referenced local images, `srcset` candidates, scripts and page links resolve.
+- [x] `order.html` and `contacts.html` load `js/main.js`, so accessible validation actually runs on these pages.
+- [x] The required-consent checkbox has an ID, allowing the validation script to associate an error message with it.
+- [x] `node --check js/main.js` passes.
+- [x] CSS files parse without syntax errors.
+
+Visual checks at the five required widths, keyboard interaction checks and an actual Lighthouse run remain manual tasks in Chrome.
