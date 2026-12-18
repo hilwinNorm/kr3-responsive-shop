@@ -11,6 +11,7 @@
   <script src="js/main.js" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main">Перейти к основному содержимому</a>
 <header class="site-header">
   <div class="site-header__inner">
     <a class="site-header__logo" href="index.html">ShopProject</a>
@@ -25,7 +26,7 @@
     </nav>
   </div>
 </header>
-<main id="main">
+<main id="main" tabindex="-1">
   <section class="hero section" aria-labelledby="hero-title">
     <div class="hero__content">
       <p class="eyebrow">Учебный интернет-магазин</p>
@@ -140,9 +141,9 @@
 <dialog class="order-dialog" id="order-dialog" aria-labelledby="order-dialog-title">
   <div class="order-dialog__header">
     <h2 class="order-dialog__title" id="order-dialog-title">Оформление заявки</h2>
-    <button class="order-dialog__icon-close" type="button" id="close-order-dialog" aria-label="Закрыть окно">×</button>
+    <button class="order-dialog__icon-close" type="button" id="close-order-dialog" aria-label="Закрыть окно"><span aria-hidden="true">×</span></button>
   </div>
-  <form class="order-form" id="order-form" action="#" method="post" novalidate>
+  <form class="order-form" id="order-form" action="#" method="post" novalidate data-accessible-validation>
     <input id="selected-product" name="selected-product" type="hidden">
     <div class="order-form__group"><label class="order-form__label" for="order-topic">Тема заявки</label><select class="order-form__select" id="order-topic" name="topic" required><option value="">Выберите тему</option><option value="product">Заказ товара</option><option value="consultation">Консультация</option><option value="delivery">Доставка</option></select></div>
     <div class="order-form__group"><label class="order-form__label" for="order-name">Имя</label><input class="order-form__input" id="order-name" name="name" type="text" autocomplete="name" required></div>

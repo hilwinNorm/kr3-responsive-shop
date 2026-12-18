@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Перейти к основному содержимому</a>
 <header class="site-header">
   <div class="site-header__inner">
     <a class="site-header__logo" href="index.html">ShopProject</a>
@@ -24,7 +25,7 @@
     </nav>
   </div>
 </header>
-<main id="main">
+<main id="main" tabindex="-1">
   <nav class="breadcrumbs" aria-label="Хлебные крошки"><a class="breadcrumbs__link" href="index.html">Главная</a><span class="breadcrumbs__current" aria-current="page">Контакты</span></nav>
   <section class="section page-intro"><p class="eyebrow">Мы на связи</p><h1>Контакты</h1><p>Свяжитесь с нами удобным способом или отправьте сообщение через форму.</p></section>
   <section class="section contacts-grid" aria-label="Контактная информация">
@@ -34,12 +35,13 @@
   </section>
   <section class="section form-panel" id="feedback" aria-labelledby="feedback-title">
     <h2 id="feedback-title">Обратная связь</h2>
-    <form class="order-form" action="#feedback" method="get">
+    <form class="order-form" id="contact-form" action="#feedback" method="post" novalidate data-accessible-validation>
       <div class="order-form__group"><label class="order-form__label" for="contact-name">Имя</label><input class="order-form__input" id="contact-name" name="name" type="text" autocomplete="name" required></div>
       <div class="order-form__group"><label class="order-form__label" for="contact-email">E-mail</label><input class="order-form__input" id="contact-email" name="email" type="email" autocomplete="email" required></div>
       <div class="order-form__group order-form__group--wide"><label class="order-form__label" for="contact-message">Сообщение</label><textarea class="order-form__textarea" id="contact-message" name="message" rows="5" required></textarea></div>
       <div class="order-form__actions order-form__group--wide"><button class="button button--primary" type="submit">Отправить сообщение</button></div>
     </form>
+    <p class="form-status" id="contact-form-status" role="status" aria-live="polite" hidden></p>
     <p class="form-note">Форма предназначена для демонстрации интерфейса и не подключена к серверу.</p>
   </section>
 </main>

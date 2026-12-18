@@ -669,3 +669,103 @@ main {
     scroll-behavior: auto;
   }
 }
+
+
+/* ===============================
+   Практическая работа №13 — A11y
+   =============================== */
+
+/* Keyboard users can skip repeated navigation and reach the main landmark. */
+.skip-link {
+  position: absolute;
+  z-index: 2000;
+  top: 8px;
+  left: 8px;
+  max-width: calc(100vw - 16px);
+  padding: 10px 14px;
+  transform: translateY(calc(-100% - 16px));
+  border: 2px solid #ffffff;
+  border-radius: var(--radius-sm, 6px);
+  color: #ffffff;
+  background: #111111;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: translateY(0);
+  outline: 3px solid #0057b8;
+  outline-offset: 3px;
+}
+
+/* Consistent, high-visibility focus for links, buttons, fields and scroll regions. */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid #0057b8;
+  outline-offset: 3px;
+}
+
+main:focus {
+  outline: 3px dashed #0057b8;
+  outline-offset: 3px;
+}
+
+/* Keep placeholder text readable; placeholder is supplementary, not a label. */
+.order-form__input::placeholder,
+.order-form__textarea::placeholder,
+.filters-form input::placeholder {
+  color: #4b5563;
+  opacity: 1;
+}
+
+/* Error messages are textual; invalidity is never communicated by color alone. */
+.form-error {
+  margin: 0;
+  color: #b00020;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.form-status {
+  margin: 16px 0 0;
+  padding: 12px 14px;
+  border-left: 4px solid #168a2f;
+  border-radius: 4px;
+  color: #222222;
+  background: #eefaf0;
+}
+
+.order-form [aria-invalid="true"] {
+  border: 2px solid #b00020;
+}
+
+.order-form [aria-invalid="true"]:focus-visible {
+  outline-color: #8f0019;
+}
+
+/* Native dialog supplies modal semantics; keep its title and close control visible. */
+.order-dialog__icon-close {
+  color: #222222;
+}
+
+.order-dialog::backdrop {
+  background: rgb(0 0 0 / 0.6);
+}
+
+/* Prevent focus outlines from being clipped by cards and form panels. */
+.product-card,
+.form-panel,
+.catalog-filters {
+  overflow: visible;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
