@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог учебного интернет-магазина с фильтрами и карточками товаров.">
+  <meta name="theme-color" content="#f7f7f7">
+  <title>Каталог товаров — ShopProject</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-header__logo" href="index.html">ShopProject</a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <ul class="site-nav__list">
+        <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+        <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="catalog.html" aria-current="page">Каталог</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="product.html">Товар</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <nav class="breadcrumbs" aria-label="Хлебные крошки"><a class="breadcrumbs__link" href="index.html">Главная</a><span class="breadcrumbs__current" aria-current="page">Каталог</span></nav>
+  <section class="section page-intro"><p class="eyebrow">Все предложения</p><h1>Каталог товаров</h1><p>Выберите категорию или откройте карточку товара, чтобы узнать больше.</p></section>
+  <div class="catalog-layout">
+    <aside class="catalog-filters" aria-labelledby="filters-title">
+      <h2 id="filters-title">Фильтры</h2>
+      <form class="filters-form" action="catalog.html" method="get">
+        <fieldset><legend>Категория</legend>
+          <label class="filter-option"><input type="checkbox" name="category" value="audio"> Аудио</label>
+          <label class="filter-option"><input type="checkbox" name="category" value="wearables"> Носимые устройства</label>
+          <label class="filter-option"><input type="checkbox" name="category" value="accessories"> Аксессуары</label>
+        </fieldset>
+        <fieldset><legend>Цена, руб.</legend>
+          <div class="filter-price"><label for="price-from">От</label><input id="price-from" name="price-from" type="number" min="0" inputmode="numeric" placeholder="0"></div>
+          <div class="filter-price"><label for="price-to">До</label><input id="price-to" name="price-to" type="number" min="0" inputmode="numeric" placeholder="5000"></div>
+        </fieldset>
+        <button class="button button--primary" type="submit">Применить</button>
+        <a class="filter-reset" href="catalog.html">Сбросить фильтры</a>
+      </form>
+    </aside>
+    <section class="catalog-products" aria-labelledby="catalog-products-title">
+      <div class="catalog-products__heading"><h2 id="catalog-products-title">Товары</h2><p>3 товара</p></div>
+      <div class="products-grid">
+        <article class="product-card product-card--featured">
+  <img
+  class="product-card__image"
+  src="images/headphones-640.webp"
+  srcset="images/headphones-480.webp 480w, images/headphones-640.webp 640w, images/headphones-960.webp 960w"
+  sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
+  alt="Товар 1 — наушники"
+  width="640"
+  height="480"
+  loading="lazy"
+>
+  <div class="product-card__body">
+    <h3 class="product-card__title">Товар 1 — наушники</h3>
+    <p class="product-card__description">Беспроводные наушники для музыки и звонков.</p>
+    <p class="product-card__price">1000 руб.</p>
+    <div class="product-card__actions">
+      <a class="button button--secondary" href="product.html">Подробнее</a>
+      <a class="button button--primary" href="order.html">Заказать</a>
+    </div>
+  </div>
+</article>
+        <article class="product-card">
+  <img
+  class="product-card__image"
+  src="images/watch-640.webp"
+  srcset="images/watch-480.webp 480w, images/watch-640.webp 640w, images/watch-960.webp 960w"
+  sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
+  alt="Товар 2 — часы"
+  width="640"
+  height="480"
+  loading="lazy"
+>
+  <div class="product-card__body">
+    <h3 class="product-card__title">Товар 2 — часы</h3>
+    <p class="product-card__description">Компактные часы для повседневной активности.</p>
+    <p class="product-card__price">1500 руб.</p>
+    <div class="product-card__actions">
+      <a class="button button--secondary" href="product.html">Подробнее</a>
+      <a class="button button--primary" href="order.html">Заказать</a>
+    </div>
+  </div>
+</article>
+        <article class="product-card">
+  <img
+  class="product-card__image"
+  src="images/speaker-640.webp"
+  srcset="images/speaker-480.webp 480w, images/speaker-640.webp 640w, images/speaker-960.webp 960w"
+  sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
+  alt="Товар 3 — колонка"
+  width="640"
+  height="480"
+  loading="lazy"
+>
+  <div class="product-card__body">
+    <h3 class="product-card__title">Товар 3 — колонка</h3>
+    <p class="product-card__description">Портативная колонка для дома и поездок.</p>
+    <p class="product-card__price">2000 руб.</p>
+    <div class="product-card__actions">
+      <a class="button button--secondary" href="product.html">Подробнее</a>
+      <a class="button button--primary" href="order.html">Заказать</a>
+    </div>
+  </div>
+</article>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p>&copy; 2026 ShopProject. Учебный проект.</p>
+    <p>Дисциплина: Фронтенд и бэкенд разработка</p>
+  </div>
+</footer>
+</body>
+</html>

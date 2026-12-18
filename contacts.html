@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Контактная информация и форма обратной связи учебного интернет-магазина.">
+  <meta name="theme-color" content="#f7f7f7">
+  <title>Контакты — ShopProject</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-header__logo" href="index.html">ShopProject</a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <ul class="site-nav__list">
+        <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="product.html">Товар</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
+        <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="contacts.html" aria-current="page">Контакты</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <nav class="breadcrumbs" aria-label="Хлебные крошки"><a class="breadcrumbs__link" href="index.html">Главная</a><span class="breadcrumbs__current" aria-current="page">Контакты</span></nav>
+  <section class="section page-intro"><p class="eyebrow">Мы на связи</p><h1>Контакты</h1><p>Свяжитесь с нами удобным способом или отправьте сообщение через форму.</p></section>
+  <section class="section contacts-grid" aria-label="Контактная информация">
+    <article class="contact-card"><h2>Телефон</h2><p><a href="tel:+79000000000">+7 (900) 000-00-00</a></p></article>
+    <article class="contact-card"><h2>E-mail</h2><p><a href="mailto:info@example.com">info@example.com</a></p></article>
+    <article class="contact-card"><h2>Адрес</h2><p>г. Москва, учебный проект</p></article>
+  </section>
+  <section class="section form-panel" id="feedback" aria-labelledby="feedback-title">
+    <h2 id="feedback-title">Обратная связь</h2>
+    <form class="order-form" action="#feedback" method="get">
+      <div class="order-form__group"><label class="order-form__label" for="contact-name">Имя</label><input class="order-form__input" id="contact-name" name="name" type="text" autocomplete="name" required></div>
+      <div class="order-form__group"><label class="order-form__label" for="contact-email">E-mail</label><input class="order-form__input" id="contact-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="order-form__group order-form__group--wide"><label class="order-form__label" for="contact-message">Сообщение</label><textarea class="order-form__textarea" id="contact-message" name="message" rows="5" required></textarea></div>
+      <div class="order-form__actions order-form__group--wide"><button class="button button--primary" type="submit">Отправить сообщение</button></div>
+    </form>
+    <p class="form-note">Форма предназначена для демонстрации интерфейса и не подключена к серверу.</p>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p>&copy; 2026 ShopProject. Учебный проект.</p>
+    <p>Дисциплина: Фронтенд и бэкенд разработка</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Подробное описание учебного товара и его технические характеристики.">
+  <meta name="theme-color" content="#f7f7f7">
+  <title>Товар 1 — ShopProject</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-header__logo" href="index.html">ShopProject</a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <ul class="site-nav__list">
+        <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+        <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="product.html" aria-current="page">Товар</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <nav class="breadcrumbs" aria-label="Хлебные крошки"><a class="breadcrumbs__link" href="index.html">Главная</a><a class="breadcrumbs__link" href="catalog.html">Каталог</a><span class="breadcrumbs__current" aria-current="page">Товар 1</span></nav>
+  <section class="product-detail section">
+    <div class="product-detail__media"><img class="product-detail__image" src="images/headphones-960.webp" srcset="images/headphones-480.webp 480w, images/headphones-640.webp 640w, images/headphones-960.webp 960w" sizes="(max-width: 767px) 100vw, 50vw" alt="Беспроводные наушники — товар 1" width="960" height="720"></div>
+    <div class="product-detail__content"><p class="eyebrow">Аудио · В наличии</p><h1>Товар 1 — беспроводные наушники</h1><p class="product-detail__description">Удобные беспроводные наушники для прослушивания музыки, онлайн-звонков и повседневного использования. Это демонстрационная карточка учебного магазина.</p><p class="product-detail__price">1000 руб.</p><div class="product-detail__actions"><a class="button button--primary" href="order.html?product=product-1">Оформить заявку</a><a class="button button--secondary" href="catalog.html">Назад в каталог</a></div><p class="availability"><span class="availability__dot" aria-hidden="true"></span> Есть в наличии</p></div>
+  </section>
+  <section class="section" aria-labelledby="specs-title"><div class="section__heading"><p class="eyebrow">Подробности</p><h2 id="specs-title">Характеристики</h2></div>
+    <div class="table-wrapper" tabindex="0" role="region" aria-label="Таблица характеристик товара. На узком экране таблицу можно прокручивать по горизонтали.">
+      <table class="product-table"><caption>Технические характеристики товара 1</caption><thead><tr><th scope="col">Параметр</th><th scope="col">Значение</th></tr></thead><tbody>
+        <tr><th scope="row">Категория</th><td>Аудиотехника</td></tr><tr><th scope="row">Тип подключения</th><td>Bluetooth</td></tr><tr><th scope="row">Время работы</th><td>До 20 часов</td></tr><tr><th scope="row">Цвет</th><td>Графитовый</td></tr><tr><th scope="row">Цена</th><td>1000 руб.</td></tr><tr><th scope="row">Наличие</th><td>В наличии</td></tr>
+      </tbody></table>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p>&copy; 2026 ShopProject. Учебный проект.</p>
+    <p>Дисциплина: Фронтенд и бэкенд разработка</p>
+  </div>
+</footer>
+</body>
+</html>
